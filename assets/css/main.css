@@ -1821,6 +1821,16 @@
 				color: #FFF;
 			}
 
+			/* Media Coverage: base link color equals the style1 background, so make outlet links white */
+			section#media a {
+				color: #fff;
+				font-weight: 600;
+			}
+
+			section#media a:hover {
+				color: #e0ebf7;
+			}
+
 		@media screen and (max-width: 980px) {
 
 			section.wrapper, article.wrapper {
